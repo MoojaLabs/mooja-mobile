@@ -18,7 +18,7 @@ Flutter mobile application for the Mooja protest coordination platform. Provides
 - **Local Storage**: flutter_secure_storage
 - **Routing**: Go_router
 
-## Getting Started
+## Getting Started 
 
 ### Prerequisites
 - Flutter SDK (version 3.24.0 or higher)
